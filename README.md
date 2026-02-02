@@ -14,7 +14,7 @@ A modern, responsive freelancer portfolio website for a full-stack developer, fe
 
 The portfolio highlights expertise in:
 - **Frontend**: React, Vue.js, HTML5, CSS3, JavaScript
-- **Backend**: PHP, C#, Java, Python
+- **Backend**: PHP, C#, Java, Python, Node.js
 - **Specializations**: Landing Pages, Full Websites, E-Commerce Platforms
 
 ## 📋 Sections
@@ -61,6 +61,33 @@ The portfolio highlights expertise in:
 1. **Clone or Download** the files to your local machine
 2. **Open** `index.html` in your web browser
 3. **Customize** the content to match your personal information
+
+### Firebase Deployment
+
+1. **Install Firebase CLI** (if not already installed):
+   ```bash
+   npm install -g firebase-tools
+   ```
+
+2. **Login to Firebase**:
+   ```bash
+   firebase login
+   ```
+
+3. **Initialize Firebase Hosting**:
+   ```bash
+   firebase init hosting
+   ```
+   - Select your Firebase project
+   - Set public directory to `.` (current directory)
+   - Configure as a single-page app: No
+
+4. **Deploy to Firebase**:
+   ```bash
+   firebase deploy
+   ```
+
+Your site will be live at `https://your-project-id.web.app`
 
 ### File Structure
 
@@ -149,7 +176,7 @@ contactForm.addEventListener('submit', async (e) => {
     const formData = {
         name: document.getElementById('name').value,
         email: document.getElementById('email').value,
-        subject: document.getElementById('subject').value,
+        title: document.getElementById('title').value,
         message: document.getElementById('message').value
     };
     

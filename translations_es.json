@@ -1,0 +1,190 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "Acerca de",
+    "services": "Servicios",
+    "skills": "Habilidades",
+    "portfolio": "Portafolio",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "title1": "Construyendo",
+    "title2": "Excelencia Digital",
+    "description": "Desarrollador Full-Stack especializado en crear páginas de destino de alta calidad con diseños profesionales, informativos, detallados, y animaciones atractivas para código listo para producción.",
+    "btn1": "Comenzar",
+    "btn2": "Ver Trabajo",
+    "stat1": "Proyectos Completados",
+    "stat2": "Lenguajes de Programación",
+    "stat3": "Industrias Atendidas"
+  },
+  "about": {
+    "tag": "Acerca de Mí",
+    "title1": "Transformando Ideas en",
+    "title2": "Realidad Digital",
+    "description": "Con experiencia en múltiples lenguajes de programación e industrias, entrego soluciones personalizadas que superan las expectativas.",
+    "card1": {
+      "title": "Precisión y Calidad",
+      "desc": "Cada proyecto se elabora con atención al detalle, asegurando implementaciones perfectas de píxeles desde diseños de Figma."
+    },
+    "card2": {
+      "title": "Entrega Rápida",
+      "desc": "Proceso de desarrollo eficiente sin comprometer la calidad, entregando proyectos a tiempo y dentro del presupuesto."
+    },
+    "card3": {
+      "title": "Experiencia Full-Stack",
+      "desc": "Conocimiento integral de tecnologías frontend y backend para construir soluciones completas y escalables."
+    }
+  },
+  "services": {
+    "tag": "Servicios",
+    "title1": "Lo Que",
+    "title2": "Ofrezco",
+    "description": "Servicios integrales de desarrollo web adaptados a las necesidades de su negocio",
+    "card": {
+      "title": "Páginas de Destino",
+      "desc": "Páginas de destino de alta conversión con diseños hermosos, informativos y detallados, y animaciones atractivas diseñadas para captar atención y generar acción. Optimizadas para rendimiento y experiencia de usuario."
+    },
+    "feature1": "Diseño Responsivo",
+    "feature2": "Optimizado para SEO",
+    "feature3": "Carga Rápida",
+    "feature4": "Enfocado en Conversión"
+  },
+  "skills": {
+    "tag": "Habilidades Técnicas",
+    "title1": "Tecnologías Que",
+    "title2": "Domino",
+    "description": "Proficiente en lenguajes de programación y frameworks modernos",
+    "react": {
+      "title": "React",
+      "desc": "Construyendo interfaces de usuario dinámicas y basadas en componentes con React y Next.js"
+    },
+    "vue": {
+      "title": "Vue.js",
+      "desc": "Creando aplicaciones web progresivas con frameworks Vue y Nuxt.js"
+    },
+    "python": {
+      "title": "Python",
+      "desc": "Creando aplicaciones impulsadas por datos con frameworks Django y Flask"
+    }
+  },
+  "industries": {
+    "tag": "Experiencia",
+    "title1": "Industrias en las Que He",
+    "title2": "Trabajado",
+    "description": "Experiencia diversa en múltiples sectores y dominios",
+    "legal": {
+      "title": "Legal",
+      "desc": "Sitios web de firmas legales, sistemas de gestión de casos y portales de clientes con manejo seguro de documentos."
+    },
+    "medical": {
+      "title": "Médico",
+      "desc": "Plataformas de atención médica, sistemas de reserva de citas y soluciones de gestión de pacientes."
+    },
+    "artistry": {
+      "title": "Artesanía",
+      "desc": "Sitios web de portafolio para artistas, galerías y profesionales creativos que muestran su trabajo."
+    },
+    "literature": {
+      "title": "Literatura",
+      "desc": "Sitios web de autores, plataformas de publicación y librerías en línea con funciones ricas de contenido."
+    },
+    "business": {
+      "title": "Negocios",
+      "desc": "Sitios web corporativos, sistemas CRM y soluciones de automatización empresarial."
+    },
+    "retail": {
+      "title": "Retail",
+      "desc": "Plataformas de comercio electrónico, sistemas de inventario e integraciones de punto de venta."
+    }
+  },
+  "portfolio": {
+    "tag": "Portafolio",
+    "title1": "Proyectos",
+    "title2": "Destacados",
+    "description": "Una selección de trabajos recientes que muestran mis capacidades",
+    "project1": {
+      "title": "Sitio Web de Firma Legal",
+      "tech": "React • Node.js • MongoDB"
+    },
+    "project2": {
+      "title": "Portafolio de Artista",
+      "tech": "Next.js • Python • PostgreSQL"
+    },
+    "project3": {
+      "title": "Plataforma Tech Staff",
+      "tech": "Figma • Diseño • Prototipado"
+    },
+    "project4": {
+      "title": "Aplicación Web Transportes",
+      "tech": "Firebase • React • Aplicación Web"
+    },
+    "project5": {
+      "title": "Portafolio Jasmine Pedraza",
+      "tech": "Canva • Diseño • Portafolio"
+    },
+    "project6": {
+      "title": "Herramienta de Moderación de Contenido",
+      "tech": "Python • React • Next.js",
+      "desc": "Esta es una herramienta que detecta lenguaje abusivo, spam y conducta sospechosa."
+    },
+    "view": "Ver Proyecto →"
+  },
+  "contact": {
+    "tag": "Ponte en Contacto",
+    "title1": "Construyamos Algo",
+    "title2": "Increíble",
+    "description": "¿Listo para dar vida a tu proyecto? Hablemos de cómo puedo ayudarte a lograr tus objetivos.",
+    "email": {
+      "title": "Correo Electrónico",
+      "value": "contact@developer.com"
+    },
+    "linkedin": {
+      "title": "LinkedIn",
+      "value": "linkedin.com/in/developer"
+    },
+    "github": {
+      "title": "GitHub",
+      "value": "github.com/developer"
+    },
+    "form": {
+      "name": {
+        "label": "Tu Nombre"
+      },
+      "email": {
+        "label": "Tu Correo Electrónico"
+      },
+      "subject": {
+        "label": "Asunto"
+      },
+      "message": {
+        "label": "Mensaje"
+      },
+      "submit": "Enviar Mensaje"
+    }
+  },
+  "footer": {
+    "description": "Construyendo excelencia digital a través del código y la creatividad.",
+    "quicklinks": {
+      "title": "Enlaces Rápidos",
+      "home": "Inicio",
+      "services": "Servicios",
+      "portfolio": "Portafolio",
+      "contact": "Contacto"
+    },
+    "services": {
+      "title": "Servicios",
+      "landing": "Páginas de Destino",
+      "websites": "Sitios Web Completos",
+      "ecommerce": "Comercio Electrónico",
+      "custom": "Desarrollo Personalizado"
+    },
+    "connect": {
+      "title": "Conectar",
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "twitter": "Twitter",
+      "dribbble": "Dribbble"
+    },
+    "copyright": "© 2026 DevPortfolio. Todos los derechos reservados."
+  }
+}

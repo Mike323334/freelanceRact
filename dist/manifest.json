@@ -1,0 +1,21 @@
+{
+  "name": "DevPortfolio - Professional Full-Stack Developer",
+  "short_name": "DevPortfolio",
+  "description": "Professional full-stack web developer portfolio showcasing React, Vue.js, Python, and Node.js projects",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#FFD700",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["portfolio", "business", "developer"],
+  "lang": "en",
+  "dir": "ltr"
+}

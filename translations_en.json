@@ -1,0 +1,190 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "skills": "Skills",
+    "portfolio": "Portfolio",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title1": "Building Digital",
+    "title2": "Excellence",
+    "description": "Full-Stack developer specializing in creating high-quality landing pages with professional, informative, detailed designs and catchy animations to production-ready code.",
+    "btn1": "Get Started",
+    "btn2": "View Work",
+    "stat1": "Projects Completed",
+    "stat2": "Programming Languages",
+    "stat3": "Industries Served"
+  },
+  "about": {
+    "tag": "About Me",
+    "title1": "Transforming Ideas Into",
+    "title2": "Digital Reality",
+    "description": "With expertise across multiple programming languages and industries, I deliver tailored solutions that exceed expectations.",
+    "card1": {
+      "title": "Precision & Quality",
+      "desc": "Every project is crafted with attention to detail, ensuring pixel-perfect implementations from Figma designs."
+    },
+    "card2": {
+      "title": "Fast Delivery",
+      "desc": "Efficient development process without compromising quality, delivering projects on time and within budget."
+    },
+    "card3": {
+      "title": "Full-Stack Expertise",
+      "desc": "Comprehensive knowledge of frontend and backend technologies to build complete, scalable solutions."
+    }
+  },
+  "services": {
+    "tag": "Services",
+    "title1": "What I",
+    "title2": "Offer",
+    "description": "Comprehensive web development services tailored to your business needs",
+    "card": {
+      "title": "Landing Pages",
+      "desc": "High-converting landing pages with beautiful, informative, detailed designs and catchy animations designed to capture attention and drive action. Optimized for performance and user experience."
+    },
+    "feature1": "Responsive Design",
+    "feature2": "SEO Optimized",
+    "feature3": "Fast Loading",
+    "feature4": "Conversion Focused"
+  },
+  "skills": {
+    "tag": "Technical Skills",
+    "title1": "Technologies I",
+    "title2": "Master",
+    "description": "Proficient in modern programming languages and frameworks",
+    "react": {
+      "title": "React",
+      "desc": "Building dynamic, component-based user interfaces with React and Next.js"
+    },
+    "vue": {
+      "title": "Vue.js",
+      "desc": "Creating progressive web applications with Vue and Nuxt.js frameworks"
+    },
+    "python": {
+      "title": "Python",
+      "desc": "Creating data-driven applications with Django and Flask frameworks"
+    }
+  },
+  "industries": {
+    "tag": "Experience",
+    "title1": "Industries I've",
+    "title2": "Worked With",
+    "description": "Diverse experience across multiple sectors and domains",
+    "legal": {
+      "title": "Legal",
+      "desc": "Law firm websites, case management systems, and client portals with secure document handling."
+    },
+    "medical": {
+      "title": "Medical",
+      "desc": "Healthcare platforms, appointment booking systems, and patient management solutions."
+    },
+    "artistry": {
+      "title": "Artistry",
+      "desc": "Portfolio websites for artists, galleries, and creative professionals showcasing their work."
+    },
+    "literature": {
+      "title": "Literature",
+      "desc": "Author websites, publishing platforms, and online bookstores with rich content features."
+    },
+    "business": {
+      "title": "Business",
+      "desc": "Corporate websites, CRM systems, and business automation solutions."
+    },
+    "retail": {
+      "title": "Retail",
+      "desc": "E-commerce platforms, inventory systems, and point-of-sale integrations."
+    }
+  },
+  "portfolio": {
+    "tag": "Portfolio",
+    "title1": "Featured",
+    "title2": "Projects",
+    "description": "A selection of recent work showcasing my capabilities",
+    "project1": {
+      "title": "Legal Firm Website",
+      "tech": "React • Node.js • MongoDB"
+    },
+    "project2": {
+      "title": "Artist Portfolio",
+      "tech": "Next.js • Python • PostgreSQL"
+    },
+    "project3": {
+      "title": "Tech Staff Platform",
+      "tech": "Figma • Design • Prototyping"
+    },
+    "project4": {
+      "title": "Transportes Web App",
+      "tech": "Firebase • React • Web App"
+    },
+    "project5": {
+      "title": "Jasmine Pedraza Portfolio",
+      "tech": "Canva • Design • Portfolio"
+    },
+    "project6": {
+      "title": "Content Moderation Tool",
+      "tech": "Python • React • Next.js",
+      "desc": "This is a tool that detects abusive language, spam, and suspicious behavior."
+    },
+    "view": "View Project →"
+  },
+  "contact": {
+    "tag": "Get In Touch",
+    "title1": "Let's Build Something",
+    "title2": "Amazing",
+    "description": "Ready to bring your project to life? Let's discuss how I can help you achieve your goals.",
+    "email": {
+      "title": "Email",
+      "value": "contact@developer.com"
+    },
+    "linkedin": {
+      "title": "LinkedIn",
+      "value": "linkedin.com/in/developer"
+    },
+    "github": {
+      "title": "GitHub",
+      "value": "github.com/developer"
+    },
+    "form": {
+      "name": {
+        "label": "Your Name"
+      },
+      "email": {
+        "label": "Your Email"
+      },
+      "subject": {
+        "label": "Subject"
+      },
+      "message": {
+        "label": "Message"
+      },
+      "submit": "Send Message"
+    }
+  },
+  "footer": {
+    "description": "Building digital excellence through code and creativity.",
+    "quicklinks": {
+      "title": "Quick Links",
+      "home": "Home",
+      "services": "Services",
+      "portfolio": "Portfolio",
+      "contact": "Contact"
+    },
+    "services": {
+      "title": "Services",
+      "landing": "Landing Pages",
+      "websites": "Full Websites",
+      "ecommerce": "E-Commerce",
+      "custom": "Custom Development"
+    },
+    "connect": {
+      "title": "Connect",
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "twitter": "Twitter",
+      "dribbble": "Dribbble"
+    },
+    "copyright": "© 2026 DevPortfolio. All rights reserved."
+  }
+}
